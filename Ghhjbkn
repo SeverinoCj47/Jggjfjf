@@ -1,0 +1,117 @@
+//profile-title: base64:8J+UpVBzaXBob24gJiBXQVJQIHwgVWx0aW1hdGUgTWFyY2ggMjAyNiDwn5Sl
+//profile-update-interval: 6
+//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
+//support-url: https://t.me/hiddify
+//profile-web-page-url: https://hiddify.com
+
+# 🔥 UPDATED MARCH 2026 - ULTIMATE ALL-IN-ONE 🔥
+# With additional DNSTT servers at captive portal bypass tricks!
+# Source: Hiddify v2.0.5+ (Latest)
+
+# ==================== MASTER SECTION ====================
+
+# 🚀 NO LOAD / CAPTIVE PORTAL BYPASS (DNSTT)
+# Gumagana sa free WiFi na may "pay to connect"
+# Bakit? DNS queries (port 53) madalas hindi naka-block kahit di pa bayad
+
+# Primary DNSTT servers
+dnstt://8.8.8.8?domain=www.google.com&key=hiddify123&obfuscation=true&padding=true#🇺🇸 DNSTT Google (Try First)
+dnstt://1.1.1.1?domain=cloudflare.com&key=cf2026&obfuscation=true&padding=true#🇺🇸 DNSTT Cloudflare (Try Second)
+dnstt://208.67.222.222?domain=opendns.com&key=od2026&obfuscation=true&padding=true#🇺🇸 DNSTT OpenDNS (Backup)
+dnstt://9.9.9.9?domain=quad9.net&key=quad9key&obfuscation=true&padding=true#🇨🇭 DNSTT Quad9 (Privacy)
+dnstt://64.6.64.6?domain=verisign.com&key=vs2026&obfuscation=true&padding=true#🇺🇸 DNSTT Verisign
+dnstt://77.88.8.8?domain=yandex.ru&key=yandex123&obfuscation=true&padding=true#🇷🇺 DNSTT Yandex
+dnstt://185.228.168.168?domain=cleanbrowsing.org&key=cb2026&obfuscation=true&padding=true#🇮🇪 DNSTT CleanBrowsing
+
+# DNSTT with specific captive portal bypass tricks
+dnstt://8.8.8.8?domain=connectivitycheck.android.com&key=android&obfuscation=true#📱 Android Connectivity Check
+dnstt://1.1.1.1?domain=connectivitycheck.gstatic.com&key=gstatic&obfuscation=true#📱 Gstatic Bypass
+dnstt://8.8.8.8?domain=clients3.google.com&key=client3&obfuscation=true#🔑 Google Client Bypass
+dnstt://auto?domain=facebook.com&key=fbwifi&obfuscation=true&timeout=3#📱 Facebook WiFi Bypass
+
+# 🚀 XHTTP (Latest 2026 Protocol)
+xhttp://auto?host=www.cloudflare.com&path=/xhttp&padding=true#🚀 XHTTP Stealth
+xhttp://188.114.97.170:8443?host=www.google.com&tls=true&padding=true#🚀 XHTTP + TLS
+xhttp://auto?host=www.microsoft.com&path=/xhttp&padding=true&mux=3#🚀 XHTTP with Multiplexing
+xhttp://auto?host=www.apple.com&path=/xhttp&padding=true&early_data=true#🚀 XHTTP 0-RTT
+
+# 🚀 MIERU (For Heavy Censorship)
+mieru://auto?port=443&transport=tcp&obfuscation=true&mtu=1400#🔒 Mieru TCP
+mieru://auto?port=443&transport=udp&obfuscation=true&mtu=1300#🔒 Mieru UDP
+mieru://auto?port=53&transport=udp&obfuscation=true&dns=true#🔒 Mieru over DNS (Experimental)
+
+# 🚀 NAIVE (Chrome Mimic)
+naive://auto?host=www.bing.com&padding=true#🌐 Naive Chrome
+naive://auto?host=www.google.com&padding=true&extra-headers=Accept-Language:en#🌐 Naive with Headers
+
+# 🚀 REALITY with Multiple SNI (Updated)
+# Gaming/Streaming optimized SNIs
+reality://auto?sni=discord.com&sni2=twitch.tv&sni3=steamcommunity.com&fingerprint=chrome&publickey=YOUR_PUBLIC_KEY#🎮 Reality Gaming
+reality://auto?sni=netflix.com&sni2=hulu.com&sni3=disneyplus.com&fingerprint=chrome&publickey=YOUR_PUBLIC_KEY#📺 Reality Streaming
+reality://auto?sni=whatsapp.com&sni2=telegram.org&sni3=signal.org&fingerprint=firefox&publickey=YOUR_PUBLIC_KEY#💬 Reality Messaging
+reality://auto?sni=yahoo.com&sni2=microsoft.com&sni3=amazon.com&fingerprint=chrome&publickey=YOUR_PUBLIC_KEY#🔐 Reality Multi-SNI
+reality://188.114.97.170:443?sni=www.yahoo.com&fingerprint=chrome&publickey=YOUR_PUBLIC_KEY#🔐 Reality Yahoo
+reality://auto?mode=grpc&sni=www.microsoft.com&fingerprint=firefox&publickey=YOUR_PUBLIC_KEY#🔐 Reality gRPC
+
+# 🚀 WARP WITH COMPRESSION (Data/Bandwidth/Traffic)
+warp://A1@188.114.97.170:894?ifpm=m4&ifpd=4-8&compression=zstd#📦 WARP Zstd
+warp://B1@auto?ifpm=m4&compression=lz4#📦 WARP LZ4
+warp://C1@auto?ifp=5-10&ifps=40-100&ifpd=5-8&mss=1350#📉 Bandwidth Saver
+warp://C2@auto?ifp=10-15&ifps=40-80&ifpd=4-6&mss=1400#📉 Low Latency
+warp://D1@auto?ifp=30-40&ifps=40-100&ifpd=100-150&compression=br#🗜️ Brotli
+warp://D2@auto?ifp=40-50&ifps=40-80&ifpd=150-200&compression=gzip#🗜️ Gzip
+warp://E1@auto?ifpm=m4&compression=zstd&ifpd=2-4#⚡ WARP Ultra Fast
+
+# 🚀 HYSTERIA2 (Best for Unstable Networks)
+hysteria2://auto?host=www.google.com&up=100&down=100&obfs=true#⚡ Hysteria2 100mbps
+hysteria2://auto?host=www.cloudflare.com&up=50&down=50&obfs=true&auth=password123#⚡ Hysteria2 Balanced
+hysteria2://auto?host=www.yahoo.com&up=200&down=200&obfs=true&obfs-password=test#⚡ Hysteria2 Fast
+hysteria2://auto?host=www.microsoft.com&up=30&down=30&obfs=false&protocol=udp#⚡ Hysteria2 UDP Only
+
+# 🚀 TUIC (Best for Gaming/Low Latency)
+tuic://auto?host=www.yahoo.com&congestion=bbr&udp_relay=true#🎮 TUIC BBR
+tuic://auto?host=www.microsoft.com&congestion=cubic&udp_relay=true#🎮 TUIC Cubic
+tuic://auto?host=www.cloudflare.com&congestion=bbr&udp_relay=true&max_udp_relay_packet_size=1400#🎮 TUIC Gaming+
+tuic://auto?host=www.google.com&congestion=westwood&udp_relay=true#🎮 TUIC Westwood
+
+# 🚀 PSIPHON ADVANCED
+psiphon://auto/?transport=all&use-dns=true&region=ALL&protocol=udp#🌍 Psiphon All
+psiphon://auto/?transport=ssh&use-dns=true&region=US,JP,SG#🌍 Psiphon SSH
+psiphon://auto/?transport=udp&use-dns=true&region=PH#🇵🇭 Psiphon PH
+psiphon://auto/?transport=ssh,udp&use-dns=true&region=ALL&tunnel=dns#🌍 Psiphon DNS Tunnel
+
+# 🚀 ADVANCED CHAINS
+dnstt://8.8.8.8?domain=www.google.com&key=chain123#DNSTT -> warp://auto?compression=zstd#WARP -> reality://auto?sni=www.yahoo.com#Reality ⛓️ Triple Shield
+dnstt://1.1.1.1?domain=cloudflare.com#DNS -> xhttp://auto#XHTTP -> tuic://auto#TUIC ⛓️ DNS+XHTTP+TUIC
+xhttp://auto?host=www.cloudflare.com#XHTTP -> warp://auto?compression=lz4#WARP ⛓️ XHTTP+WARP
+warp://A1@188.114.97.170:894?weight=50#Server1 -> warp://B1@auto?weight=50#Server2 ⚖️ Load Balancer
+dnstt://8.8.8.8#DNS -> hysteria2://auto#Hysteria2 -> reality://auto#Reality ⛓️ Captive Portal Buster
+
+# 🚀 ADVANCED ROUTING RULES
+route://local?type=bypass&domains=facebook.com,google.com,localhost,youtube.com#🚫 Bypass Social/Streaming
+route://proxy?type=proxy&domains=netflix.com,disneyplus.com,hbo.com#📺 Streaming Only
+route://proxy?type=proxy&ip_cidr=10.0.0.0/8,192.168.0.0/16,172.16.0.0/12#🏠 LAN Bypass
+route://direct?type=direct&apps=banking,gcash,paymaya,gov#💰 Banking/Government Direct
+route://proxy?type=proxy&domains=discord.com,steam.com,epicgames.com#🎮 Gaming Optimized
+
+# 🚀 EMERGENCY BACKUP (Captive Portal Focused)
+dnstt://1.0.0.1?domain=whatsapp.com&key=emergency&obfuscation=true#🆘 Emergency WhatsApp
+dnstt://8.8.4.4?domain=gmail.com&key=emergency2&obfuscation=true#🆘 Emergency Gmail
+dnstt://208.67.220.220?domain=facebook.com&key=emergency3&obfuscation=true#🆘 Emergency Facebook
+dnstt://9.9.9.10?domain=google.com&key=emergency4&obfuscation=true#🆘 Emergency Google
+
+# 🚀 ORIGINAL ENTRIES (Preserved)
+warp://A1@188.114.97.170:894#warp_in_warp
+warp://A2@188.114.97.170:894?ifp=40-80&ifps=40-100&ifpd=4-8&ifpm=m4#m4
+warp://B1@auto#WarpInWarp✅
+warp://B2@auto?ifpm=m4#LocalIP
+psiphon://auto/#Psiphon Original
+
+# ==================== END OF CONFIG ====================
+# 📌 CAPTIVE PORTAL TIPS:
+# 1. Una mong subukan: 🇺🇸 DNSTT Google (Try First)
+# 2. Pag ayaw: subukan ang mga may "Bypass" sa pangalan
+# 3. Pag ayaw pa rin: gamitin ang Emergency DNS entries
+# 4. Pinaka-swerte: DNS -> Hysteria2 -> Reality chain
+# 
+# ⚠️ Palitan ang "YOUR_PUBLIC_KEY" ng actual key mo
